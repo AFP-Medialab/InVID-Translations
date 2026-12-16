@@ -100,3 +100,4 @@ snaTools_ngramDetectionClusterHeader	Shared object	Objet partagé	Objeto compart
 snaTools_ngramDetectionTopNgramHeader	Value	Valeur	Valor	Τιμή	Valore	القيمة	Wert	値	Érték	Valor	Vrednost	Vrednost	Vrednost
 snaTools_ngramDetectionSizeHeader	Size	Taille	Tamaño	Μέγεθος	Dimensione	الحجم	Größe	サイズ	Méret	Tamanho	Veličina	Velikost	Veličina
 snaTools_ngramDetectionSizeLabel	Choose the size of the n-gram	Choisissez la taille du N-gramme	Elige el tamaño del n-grama	Επιλέξτε το μέγεθος του N-gram	Scegli la dimensione dell'N-gramma	اختر حجم N-gram	Wählen Sie die Größe des N-Gramms	Nグラムのサイズを選択してください	Válassza ki az N-gram méretét	Escolha o tamanho do N-grama	Odaberite veličinu N-grama	Izberite velikost N-grama	Izaberite veličinu N-grama
+snaTools_ngramDetectionNgramSizeHeader	N-gram size	Taille du N-gramme	Tamaño del n-grama	Μέγεθος N-gram	Dimensione N-gramma	حجم N-gram	N-Gramm-Größe	Nグラムサイズ	N-gram méret	Tamanho do N-grama	Veličina N-grama	Velikost N-grama	Veličina N-grama
